@@ -1,11 +1,7 @@
 package com.example.wemauro.core.model;
 
-import java.rmi.server.UID;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.UUID;
-
-import ch.qos.logback.classic.model.processor.LogbackClassicDefaultNestedComponentRules;
 
 /* Clase modelo de la transferencia del archivo */
 public class FileTransfer {
